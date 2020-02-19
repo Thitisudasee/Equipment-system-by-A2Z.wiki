@@ -1,5 +1,9 @@
+**A2Z Home**
+
+[Home](https://github.com/Thitisudasee/Equipment-system-by-A2Z/wiki) :house:
+
 **A2Z Wiki**
 
-:collision: [Introduction](https://github.com/Thitisudasee/Equipment-system-by-A2Z/wiki/Introduction) :collision:
+[Introduction](https://github.com/Thitisudasee/Equipment-system-by-A2Z/wiki/Introduction) :clipboard:
 
-:fire: [Test](https://github.com/Thitisudasee/Equipment-system-by-A2Z/wiki/Test) :fire:
+[Test](https://github.com/Thitisudasee/Equipment-system-by-A2Z/wiki/Test) :wrench:
