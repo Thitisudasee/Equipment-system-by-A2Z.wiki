@@ -7,11 +7,14 @@
 
 -Install Python 3.4+ [:arrow_double_down:](https://www.python.org/downloads/)
 
--Install PIP (Python installer package)
+-Install PIP (Python installer package) [:arrow_double_down:](https://pip.pypa.io/en/latest/installing.html)
 
--Install Robot Framework through PIP
 
--Install Selenium Library for Robot Framework
+-Install Robot Framework through PIP [:arrow_double_down:](https://github.com/robotframework/robotframework/blob/master/INSTALL.rst)
+
+
+-Install Selenium Library for Robot Framework [:arrow_double_down:](https://github.com/robotframework/SeleniumLibrary)
+
 
 -Install Webdrivermanager and web drivers that you need
 
