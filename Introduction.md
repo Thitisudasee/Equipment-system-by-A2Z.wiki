@@ -1,12 +1,19 @@
-**บทนำ**
-  **ภาพรวมของระบบ**
-    เว็บแอพพลิเคชั่น ระบบยืม-คืนครุภัณฑ์ สาขาวิทยาการคอมพิวเตอร์ คณะวิทยาศาสตร์ มหาวิทยาลัยขอนแก่น เป็นเว็บไซต์สำหรับนักศึกษา อาจารย์และบุคลากร
+#   **ภาพรวมของระบบ**
+
+เว็บแอพพลิเคชั่น ระบบยืม-คืนครุภัณฑ์ สาขาวิทยาการคอมพิวเตอร์ คณะวิทยาศาสตร์ มหาวิทยาลัยขอนแก่น เป็นเว็บไซต์สำหรับนักศึกษา อาจารย์และบุคลากร
 ภายในสาขาที่ต้องการยืมอุปกรณ์ต่างๆนำมาศึกษาทำงานหรือทำโครงการเป็นต้น
+
 วันที่ 13 กุมภาพันธ์ 2563 รับ Product backlog item
+
 ทางคณะผู้จัดการเลือกทำงานตามใบการ์ดดังนี้
+
 ใบที่ 1 As an admin, I want to maintain the list of equipment and tool in the department. 
+
 So that, I can keep the information up-to-date.
+
 ใบที่ 2 As an admin, I want to send the status of each equipment tool. So that, I can keep track on my to do list.
+
 ใบที่ 25 As a user, I want to apply membership. So that, I can start using the website.
+
 ใบที่ 26 As a user, I want to login. So that, I can make a request
 
