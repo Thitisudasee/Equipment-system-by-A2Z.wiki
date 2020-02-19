@@ -1,11 +1,13 @@
+# Test Methodology and Test Process
+
 คณะผู้จัดทำได้ทำวิธีการตรวจสอบคือ ทดสอบแบบอัตโนมัติ (Automated test) และทดสอบแบบทดสอบด้วยมือ (Manual test) 
 * การทดสอบแบบอัตโนมัติ เป็นการเขียนสคริปต์สำหรับใช้ในการทดสอบระดับ UAT (User Acceptance Test) ด้วย Robot Framework
 
     โดยการติดตั้ง Robot Framework ประกอบด้วย
 
--Install Python 3.4+
+-Install Python 3.4+ [:arrow_double_down:](https://www.python.org/downloads/)
 
--Install PIP(Python installer package)
+-Install PIP (Python installer package)
 
 -Install Robot Framework through PIP
 
