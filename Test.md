@@ -1,1 +1,32 @@
-วิธีทดสอบระบบ
+คณะผู้จัดทำได้ทำวิธีการตรวจสอบคือ ทดสอบแบบอัตโนมัติ (Automated test) และทดสอบแบบทดสอบด้วยมือ (Manual test) 
+* การทดสอบแบบอัตโนมัติ เป็นการเขียนสคริปต์สำหรับใช้ในการทดสอบระดับ UAT (User Acceptance Test) ด้วย Robot Framework
+
+    โดยการติดตั้ง Robot Framework ประกอบด้วย
+
+-Install Python 3.4+
+
+-Install PIP(Python installer package)
+
+-Install Robot Framework through PIP
+
+-Install Selenium Library for Robot Framework
+
+-Install Webdrivermanager and web drivers that you need
+
+สภาพแวดล้อมในการทดสอบ (Testing Environment)
+
+1.ฮาร์ดแวร์(Hardware)
+
+Acer
+
+ชื่อหน่วยประมวลผล: Intel core i5
+
+ความเร็วหน่วยประมวลผล: 2.5 GHz
+
+หน่วยความจำ: 4 GB
+
+2.ซอฟต์แวร์(software)
+
+ระบบปฏิบัติ: Windows 10 Pro
+
+การบราวเซอร์: Google chrome เวอร์ชั่น 80.0.3987.106
