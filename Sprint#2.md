@@ -9,8 +9,6 @@
 
 [Robot Test(UAT)](https://drive.google.com/drive/u/0/folders/1R6ZRaHFgUXRSP2A44cBqJ7GaSPHa9g2u)
 
-* 
-[A-dapt Blueprint](https://drive.google.com/drive/u/0/folders/1Ci_fenZ1L9oHZgA9uZ9fYFZEd59iy8yi)
+* [A-dapt Blueprint](https://drive.google.com/drive/u/0/folders/1Ci_fenZ1L9oHZgA9uZ9fYFZEd59iy8yi)
 
-* Log(ตารางการทำงานของคนให้ทีม)
-[Log](https://drive.google.com/drive/u/0/folders/1YsP9a_6hzZFS4_rReY0X8kuRZHqphBuZ)
+* Log(ตารางการทำงานของคนให้ทีม) [Log](https://drive.google.com/drive/u/0/folders/1YsP9a_6hzZFS4_rReY0X8kuRZHqphBuZ)
