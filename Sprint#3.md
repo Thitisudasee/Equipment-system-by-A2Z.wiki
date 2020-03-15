@@ -1,0 +1,16 @@
+* ระบบงานที่ทีมได้จัดทำ
+[Working SW(ระบบงาน)](http://10.199.66.227/SoftEn2020/Sec03/A2Z/)
+
+******หมายเหตุ หากต้องการเปิดเว็บ ต้องทำการเชื่อม VPN มหาวิทยาลัยขอนแก่นก่อน จึงจะเปิดเซิร์ฟเวอรืได้******
+
+* การทดสอบระบบทางทีมจัดได้ทดสอบระบบจาก Robot Test และ Manual Test
+
+     [Design Test](https://docs.google.com/spreadsheets/d/1PKDeFTJ3qu3UkCtoNOPgGUhlBvhX24CcgG4dT-PGG14/edit#gid=1608485616)
+
+     [Robot Test(UAT)](https://drive.google.com/drive/u/0/folders/1R6ZRaHFgUXRSP2A44cBqJ7GaSPHa9g2u)
+
+* [A-dapt Blueprint การ์ดใบ 1](https://drive.google.com/drive/u/0/folders/1z_hpUnLWM9VgwjjXk-Fx1PqN2020t8uP)
+
+* [A-dapt Blueprint การ์ดใบ 26](https://drive.google.com/drive/u/0/folders/14VJ60VnHON-rknP8S0tD3AD20TI2TPOX)
+
+* [Log](https://kkumail-my.sharepoint.com/:x:/p/thitisuda_s/EXZx8wPpnzpCpn9xTF8R5z0BUjklRQa7ECE7WKB0nqYCOg?e=xgZ3YV)(ตารางการทำงานของคนให้ทีม)
