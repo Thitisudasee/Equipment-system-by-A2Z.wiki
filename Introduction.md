@@ -18,3 +18,6 @@
 - ใบที่ 26 As a user, I want to login. So that, I can make a request
 ***(รับมาแก้ไขงานเดิมเนื่องจากส่งไม่ผ่าน)
 
+
+[อุปกรณ์ที่ใช้ในการทำงาน](https://github.com/Thitisudasee/Equipment-system-by-A2Z/wiki/EquipmentsSystem_A2Z)
+
