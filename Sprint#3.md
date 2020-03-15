@@ -1,3 +1,10 @@
+วันที่ 12 มีนาคม 2563 รับงาน Sprint#3 ทางคณะผู้จัดการเลือกทำงานตามใบการ์ดดังนี้
+
+ใบที่ 1 As an admin, I want to maintain the list of equipment and tool in the department. So that, I can keep the information up-to-date.
+ใบที่ 26 As a user, I want to login. So that, I can make a request ***(รับมาแก้ไขงานเดิมเื่องจากส่งไม่ผ่าน)
+
+---------------------------------------------------------------------
+
 * ระบบงานที่ทีมได้จัดทำ
 [Working SW(ระบบงาน)](http://10.199.66.227/SoftEn2020/Sec03/A2Z/)
 
