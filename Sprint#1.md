@@ -6,5 +6,4 @@
 * การทดสอบระบบทางทีมจัดได้ทดสอบระบบจาก Robot Test และ Manual Test
 [Test(UAT) ](https://drive.google.com/drive/u/0/folders/1FDEJWy_EVNcnhsdiYu81gGFh6qhfiqps)
 
-* Log(ตารางการทำงานของคนให้ทีม)
-[Log](https://drive.google.com/drive/u/0/folders/19dB05LOR1qTzrVONiZVhLj6ijodhO9A8)
+* [Log](https://drive.google.com/drive/u/0/folders/19dB05LOR1qTzrVONiZVhLj6ijodhO9A8) (ตารางการทำงานของคนให้ทีม)
